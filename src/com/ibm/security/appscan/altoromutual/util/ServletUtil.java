@@ -402,7 +402,7 @@ public class ServletUtil {
 												+ "Please set \"basePath\" property in /WebContent/swagger/properties.json file manually to match your context path with /api suffix\n"
 												+ "For example: /AltoroJ/api if AltoroJ index page is at http://appscanvm/AltoroJ/index.html /n"
 												+ "Error message: " + e.getMessage());
-//			e.printStackTrace();
+			e.printStackTrace();
 		}
 		
 		//parse swagger properties
